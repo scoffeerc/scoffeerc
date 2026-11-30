@@ -1,36 +1,79 @@
 
-<img width="2560" height="1440" alt="scoffee" src="https://github.com/user-attachments/assets/2404eb89-6020-4bf5-9fa7-afa456fb0841" />
-##Scoffeerc
+### Frontend Developer | React · JavaScript · TypeScript
 
-Bienvenido/a al rincón donde el **código se cruza con la imaginación**. Este repositorio no es solo técnica: es una zona de juego entre la lógica y el arte digital.
+Estudiante de Ingeniería en Sistemas de Información en UTN.BA, enfocada en el desarrollo de aplicaciones web interactivas y experiencias digitales.
 
-## 💕 ¿Qué hay acá?
+Me interesa construir interfaces que combinen funcionalidad, rendimiento y diseño, utilizando tecnologías web modernas.
 
-- 🎬 **Videos de lyrics** combinando música y escenas de películas icónicas.
-- 🌐 **Sitios web creativos**: desde enciclopedias interactivas hasta eCommerce visuales e interactivo.
-- 🧠 **Buscadores personalizados**, juegos visuales, y experiencias web con foco en la creatividad
-- ⚙️ Proyectos donde diseño y código trabajan en conjunto, sin fricciones.
-
-## 🛠️ Herramientas de elección
-
-- **HTML / CSS / JavaScript**  
-- **React**, **TailwindCSS**, **Node.js**
-- **FFmpeg**, **After Effects**, **Canvas API**
-- **Git**, **Figma**, **Photoshop**, **VSCode**
-
-## ✨ Estilo de trabajo
-
-- Creatividad primero. Luego optimización.
-- Interfaces que cuenten algo, no solo que funcionen.
-- Cada proyecto es una excusa para **aprender, fallar y construir algo mejor**.
-- Nada de templates genéricos: lo hecho a mano se nota.
-
-## 🚀 Visión
-
-Transformar ideas en productos digitales **que sorprendan**.  
-Construir herramientas que **entretengan, informen o emocionen**.  
-Y por supuesto, seguir creando por el simple placer de hacerlo.
+Actualmente estoy desarrollando proyectos personales y académicos para profundizar mis conocimientos en frontend y seguir creciendo como desarrolladora.
 
 ---
 
-> *“El mejor código no solo resuelve problemas. También cuenta una historia.”*
+## 👩‍💻 Sobre mí
+
+- 🎓 Estudiante de Ingeniería en Sistemas de Información en UTN.BA.
+- 💻 Enfocada en desarrollo frontend con React y JavaScript.
+- 🧩 Interesada en arquitectura de componentes, gestión de estado y rendimiento web.
+- 🎨 Me gusta combinar programación, diseño y creatividad en proyectos interactivos.
+- 🚀 Buscando oportunidades Junior, Trainee o pasantías en desarrollo web.
+
+---
+
+## 🛠️ Tecnologías y herramientas
+
+**Frontend**
+
+HTML5 · CSS3 · JavaScript ES6+ · TypeScript · React · Next.js
+
+**Estilos**
+
+SASS · Tailwind CSS · Styled Components
+
+**Gestión de estado**
+
+Redux · Context API · Zustand
+
+**Herramientas**
+
+Git · GitHub · Vite · Webpack · Vercel
+
+**En aprendizaje y formación**
+
+Node.js · Desarrollo Full Stack
+
+---
+
+## 🚀 Proyecto destacado
+
+### Simulador Interactivo de Dinámica Poblacional
+
+**React · Vite · JavaScript**
+
+Aplicación web interactiva para simular y visualizar modelos matemáticos de poblaciones.
+
+- Implementación de componentes reactivos y gestión de estado.
+- Manipulación de parámetros en tiempo real.
+- Visualización gráfica de datos dinámicos.
+
+[Ver repositorio](https://github.com/scoffeerc/Simulator-Lotka-Volterra) · [Ver demo](https://g8poblaciones.netlify.app/)
+
+
+## 🎨 Creatividad y desarrollo
+
+Además del desarrollo frontend, me interesa explorar la intersección entre código, diseño y contenido digital.
+
+Disfruto creando experiencias visuales e interactivas, experimentando con nuevas herramientas y transformando ideas en proyectos funcionales.
+
+---
+
+## 📚 Formación
+
+- Estudiante de Ingeniería en Sistemas de Información — UTN.BA.
+- Certificación Full Stack Developer — JavaScript / Node.js / React.
+- Certificación Frontend JavaScript Avanzado.
+
+---
+
+## 📫 Contacto
+
+- Email: sabrichamis@gmail.com
